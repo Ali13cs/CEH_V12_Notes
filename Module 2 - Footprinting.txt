@@ -1,0 +1,34 @@
+++Lab 1:
+Uses PING command
+
+++Lab 2: Web Services
+
+--Task 1:
+Uses "Netcraft" tool, https://sitereport.netcraft.com/
+Also, some tools to go over: Submist3r, Pentest-Tools Find Subdomains pentest-tools.com
+
+---Task 2:
+Uses website peekyou.com
+
+--Task 3:
+Uses "Harvester" tool
+
+--Task 4:
+Uses TOR browser to browse dark web
+
+--Task 5: Determine target OS through passive footprinting
+Uses web service "Censys"
+
+
+++Lab 3: Footprinting through Social Networking Sites
+
+--Task 1: Gather employees information from LinkedIn using Harvester
+Uses tool "Harvester"
+
+--Task 2: Gather personal information from various Social Networking sites using Sherlock
+Uses python program "Sherlock"
+
+--Task 3: Gather information using Followerwonk
+Uses online tool "Followerwonk"
+
+
